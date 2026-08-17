@@ -1,0 +1,96 @@
+/* Adapted from "Ana _Clara_Project.sas" (anaclarat/SAS_Middle_Project).
+ * The original defines %DATES(DATA,VAR) -- a date-frequency profiler that
+ * chains PROC SUMMARY (min/max), PROC FREQ, PROC SQL, PROC PRINT and a
+ * PROC SGPLOT trend line with a REFLINE marking the peak day -- and calls
+ * it as %DATES(PERM.CRM,ACTDT); against the raw account-activation dates
+ * in the project's CRM extract. The macro body is unchanged; this bundle
+ * supplies a small inline WORK.CRM with an Actdt column standing in for
+ * the author's CRM extract, then makes the same macro call the author
+ * used. The loader's INPUT statement uses colon-modified informats
+ * (Acctno: $14. Actdt: mmddyy10.), matching the author's own style in
+ * the source script's CRM load. */
+
+%MACRO DATES(DATA,VAR);
+TITLE1 " ANALYSIS OF &VAR";
+/*MINIMUM AND MAXIMUM DATES*/
+TITLE2 "MINIMUM AND MAXIMUM &VAR DATES";
+
+/*# OBS, MIN, AND MAX*/
+PROC SUMMARY DATA = &DATA;
+VAR &VAR;
+OUTPUT OUT = DATE_ACT N = N_OBS MIN=MIN MAX=MAX;
+
+PROC PRINT;
+VAR MIN MAX; RUN;
+
+PROC FREQ DATA = &DATA;
+FOOTNOTE "*10 FIRST OBSERVATIONS";
+TABLES &VAR/ OUT = FREQ_DATE NOPRINT; RUN;
+
+TITLE2;
+FOOTNOTE;
+
+PROC SQL;
+CREATE TABLE FREQ_DATE_&VAR AS
+	SELECT
+		&VAR,
+		COUNT
+	FROM
+		FREQ_DATE
+	WHERE NOT MISSING(&VAR);
+QUIT;
+PROC SQL NOPRINT;
+	SELECT 	MAX(COUNT) INTO: MAX1
+	FROM FREQ_DATE
+	WHERE NOT MISSING(&VAR);
+QUIT;
+
+TITLE "FREQUENCY OF &VAR";
+FOOTNOTE "FIRST 10 OBSERVATIONS";
+PROC PRINT DATA = FREQ_DATE_&VAR (OBS=10);
+RUN;
+
+FOOTNOTE;
+
+PROC SGPLOT DATA = FREQ_DATE_&VAR;
+TITLE "FREQUENCY OF &VAR PER DATE";
+SERIES X= &VAR Y= COUNT;
+REFLINE &MAX1 / AXIS=Y
+LINEATTRS=(THICKNESS=2 COLOR=RED PATTERN=DASH)
+LABEL=("MAX");
+YAXIS GRID OFFSETMAX=0.05;
+RUN;
+
+TITLE "DAY WITH MOST #";
+PROC SQL;
+SELECT &VAR,COUNT
+FROM FREQ_DATE_&VAR
+HAVING MAX(COUNT)=COUNT;
+QUIT;
+TITLE;
+
+%MEND DATES;
+
+DATA CRM;
+INPUT Acctno: $14. Actdt: mmddyy10.;
+FORMAT Actdt mmddyy10.;
+DATALINES;
+A0000000001    01/15/1999
+A0000000002    02/10/1999
+A0000000003    01/15/1999
+A0000000004    04/20/1999
+A0000000005    01/15/1999
+A0000000006    06/02/1999
+A0000000007    07/19/1999
+A0000000008    01/15/1999
+A0000000009    09/14/1999
+A0000000010    10/08/1999
+A0000000011    11/02/1999
+A0000000012    12/25/1999
+A0000000013    01/03/2000
+A0000000014    02/17/2000
+A0000000015    01/15/1999
+;
+RUN;
+
+%DATES(CRM,ACTDT);

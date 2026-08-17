@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:57:00Z",
+  "_captured_run_id": "r_d836bb54279d4c12add254d449172931",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote SEG (20 rows, 2 columns).",
+    "NOTE: Option TITLE changed to BIVARIATE ANALYSIS OF ACTIVE AND GOODCREDIT FOR SEG.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

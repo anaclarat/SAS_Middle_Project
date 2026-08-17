@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_dates_macro",
+  "source_file": "Ana _Clara_Project.sas",
+  "source_blob_sha": "0d365817228126d82ba76ba165d35ded34268f72",
+  "source_commit": "e10326e96fa25ad7a1c8215114bfd753f6ed6a0b",
+  "notes": "The %DATES(DATA,VAR) macro (PROC SUMMARY for min/max, PROC FREQ, a PROC SQL frequency table plus a SELECT INTO: macro variable for the peak count, PROC PRINT, and a PROC SGPLOT trend line with a REFLINE marking the peak day) is unchanged from the original and called exactly as the author calls it, %DATES(PERM.CRM,ACTDT); -- here against a small inline WORK.CRM (15 rows) with an Actdt column standing in for the author's CRM extract's account-activation dates."
+}

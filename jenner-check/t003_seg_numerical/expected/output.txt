@@ -1,0 +1,12 @@
+                                              THIS IS HISTOGRAM FOR Sales
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss           Mean      Median        Mode     Minimum     Maximum     Std Dev    Variance       Range   Quartile Range
+ ----------------------------------------------------------------------------------------------------------------------------------------------
+ Sales          15        0         273.13      175.00           .       60.00      780.00      226.39    51252.12      720.00           362.00
+ ----------------------------------------------------------------------------------------------------------------------------------------------
+
+                                              THIS IS HISTOGRAM FOR Sales
+
+                                          THIS IS HORIZONTAL BOXPLOT FOR Sales
