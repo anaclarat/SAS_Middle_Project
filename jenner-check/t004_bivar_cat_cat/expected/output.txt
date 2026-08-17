@@ -1,0 +1,52 @@
+                                  BIVARIATE ANALYSIS OF ACTIVE AND GOODCREDIT FOR SEG
+                               Null hypothesis:  ACTIVE is independent of the GOODCREDIT
+
+                                                   The FREQ Procedure
+
+Table of Active by GoodCredit
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Active |         0 |         1 |      Total
+-------+-----------+-----------+-----------
+N      |         2 |         5 |          7
+       |     10.00 |     25.00 |      35.00
+       |     28.57 |     71.43 |     100.00
+       |     33.33 |     35.71 |      35.00
+-------+-----------+-----------+-----------
+Y      |         4 |         9 |         13
+       |     20.00 |     45.00 |      65.00
+       |     30.77 |     69.23 |     100.00
+       |     66.67 |     64.29 |      65.00
+-------+-----------+-----------+-----------
+Total  |         6 |        14 |         20
+
+Statistics for Table of Active by GoodCredit
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.0105       0.9185
+Likelihood Ratio Chi-Square               1 0.0105       0.9183
+Continuity Adj. Chi-Square                1 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.0099       0.9206
+
+Phi Coefficient                     -0.0229
+Contingency Coefficient              0.0229
+Cramer's V                          -0.0229
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            2
+Left-sided Pr <= F                             0.6641
+Right-sided Pr >= F                            0.7233
+
+Table Probability (P)                          0.3874
+Two-sided Pr <= P                              1.0000
+
+
+If condition of chi-square are satisfied and p-value is less than significant level (5%),reject null hypothesis:There is a relationship between them at 5% significant level.

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:58:00Z",
+  "_captured_run_id": "r_3692ceabfbf1400a8766223bacea3f8f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote CRM (15 rows, 2 columns).",
+    "NOTE: Output dataset DATE_ACT has 1 observations and 5 variables.",
+    "NOTE: Table FREQ_DATE_ACTDT created.",
+    "NOTE: Macro variable MAX1 =        5"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+                                       UNIVARIATE ANALYSIS OF DealerType FOR SEG
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+DealerType                    4
+
+
+                                        Cumulative    Cumulative
+DealerType    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+A1                    5     33.33            5        33.33
+A2                    4     26.67            9        60.00
+B1                    3     20.00           12        80.00
+B2                    3     20.00           15       100.00
+                                             BARCHART OF DealerType FOR SEG

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T10:56:00Z",
+  "_captured_run_id": "r_d25cda57d07347dab85138dfa9a72315",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote SEG (15 rows, 2 columns).",
+    "NOTE: Option TITLE changed to THIS IS UNIVARIATE ANALYSIS FOR Sales IN $DATA.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: Option TITLE changed to THIS IS HORIZONTAL BOXPLOT FOR Sales."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

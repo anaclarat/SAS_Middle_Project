@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA CRM
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote CRM (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to  ANALYSIS OF ACTDT.
+NOTE: Option TITLE2 changed to MINIMUM AND MAXIMUM ACTDT DATES.
+NOTE: PROC MEANS
+NOTE: Output dataset DATE_ACT has 1 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=DATE_ACT
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC FREQ
+NOTE: Output dataset FREQ_DATE has 11 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table FREQ_DATE_ACTDT created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable MAX1 =        5
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to FREQUENCY OF ACTDT.
+NOTE: Option FOOTNOTE changed to FIRST 10 OBSERVATIONS.
+NOTE: PROC PRINT data=FREQ_DATE_ACTDT
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: PROC SGPLOT data=FREQ_DATE_ACTDT
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to DAY WITH MOST #.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA SEG
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote SEG (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to UNIVARIATE ANALYSIS OF DealerType FOR SEG.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to BARCHART OF DealerType FOR SEG.
+NOTE: PROC SGPLOT data=SEG
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
